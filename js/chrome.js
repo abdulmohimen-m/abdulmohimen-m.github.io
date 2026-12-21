@@ -122,7 +122,7 @@
 
     var studio = getStudio();
     var homeHref = resolvePath("");
-    var logoSrc = resolvePath("assets/brand/logo.svg");
+    var logoSrc = resolvePath("assets/brand/logo-icon.png");
     var navItems = getNavItems();
     var linksHtml = buildNavLinksHtml(navItems);
 
@@ -130,7 +130,7 @@
       '<div class="site-header">' +
         '<div class="container navbar">' +
           '<a class="brand" href="' + esc(homeHref) + '" aria-label="' + esc(studio.name) + '">' +
-            '<img class="brand-logo" src="' + esc(logoSrc) + '" alt="' + esc(studio.name) + '" width="40" height="40">' +
+            '<img class="brand-logo" src="' + esc(logoSrc) + '" alt="' + esc(studio.name) + '" width="44" height="44">' +
             '<span class="brand-text">' + esc(studio.name) + '</span>' +
           '</a>' +
           '<nav aria-label="Primary">' +
@@ -185,7 +185,7 @@
 
     var studio = getStudio();
     var homeHref = resolvePath("");
-    var logoSrc = resolvePath("assets/brand/logo.svg");
+    var logoSrc = resolvePath("assets/brand/mascot-full.webp");
     var privacyHref = resolvePath("privacy/");
 
     mount.innerHTML =
@@ -193,7 +193,7 @@
         '<div class="container">' +
           '<div class="footer-inner">' +
             '<a class="footer-brand" href="' + esc(homeHref) + '">' +
-              '<img src="' + esc(logoSrc) + '" alt="" width="38" height="38" aria-hidden="true">' +
+              '<img src="' + esc(logoSrc) + '" alt="" width="64" height="54" aria-hidden="true">' +
               '<div>' +
                 '<div class="footer-brand-name">' + esc(studio.name) + '</div>' +
                 '<div class="footer-brand-tag">' + esc(t("brand.tagline")) + '</div>' +

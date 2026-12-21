@@ -1,74 +1,82 @@
 /* ==========================================================================
-   Meho Creations — Design Tokens (Playful Arcade Light / Kenney-inspired)
+   Meho Creations — Design Tokens (Warm Storybook-Kenney Light)
    ========================================================================== */
 
 :root {
   /* Surfaces */
-  --bg-canvas: #F4F6F9;
+  --bg-canvas: #FAF7F0;
   --bg-surface: #FFFFFF;
-  --bg-surface-soft: #F8FAFC;
-  --bg-surface-tint: #EEF3F9;
-  --bg-hero-dot: #CFD9E5;
+  --bg-surface-soft: #FCF9F2;
+  --bg-surface-tint: #F3ECE0;
+  --bg-hero-dot: #DFD5C3;
 
   /* Borders & Tactile Lips */
-  --border-color: #DCE4EE;
-  --border-strong: #C3D0DF;
-  --lip-card: #CFD9E5;
-  --lip-card-hover: #B8C6D8;
+  --border-color: #E5DCCB;
+  --border-strong: #CFC2AA;
+  --lip-card: #DDD2BE;
+  --lip-card-hover: #C8B99F;
 
-  /* Ink */
-  --ink-strong: #0F172A;
-  --ink: #1E293B;
-  --ink-muted: #475569;
-  --ink-subtle: #64748B;
+  /* Ink (Storybook Twilight Navy) */
+  --ink-strong: #1B2440;
+  --ink: #27324F;
+  --ink-muted: #55607A;
+  --ink-subtle: #6E7891;
   --ink-on-accent: #FFFFFF;
 
-  /* Primary: Vivid Sky Blue */
-  --blue: #2563EB;
-  --blue-hover: #3B82F6;
-  --blue-lip: #1D4ED8;
-  --blue-soft: #EFF6FF;
-  --blue-soft-border: #BFDBFE;
-  --blue-soft-ink: #1D4ED8;
+  /* Primary: Royal Indigo (echoes starry pajamas) */
+  --blue: #2B59C3;
+  --blue-hover: #3B6CE0;
+  --blue-lip: #1D3E8F;
+  --blue-soft: #EEF3FF;
+  --blue-soft-border: #C7D7FE;
+  --blue-soft-ink: #1E40AF;
+
+  /* Accent: Storybook Gold (echoes golden dragon) */
+  --gold: #D99B26;
+  --gold-hover: #EAB03B;
+  --gold-lip: #A67010;
+  --gold-soft: #FEF8E7;
+  --gold-soft-border: #F5D78E;
+  --gold-soft-ink: #925E08;
 
   /* Accent: Playful Teal */
-  --teal: #0D9488;
-  --teal-hover: #14B8A6;
-  --teal-lip: #0F766E;
-  --teal-soft: #F0FDFA;
-  --teal-soft-border: #99F6E4;
-  --teal-soft-ink: #0F766E;
+  --teal: #0F8B8D;
+  --teal-hover: #14A3A5;
+  --teal-lip: #0A6769;
+  --teal-soft: #EEFBFB;
+  --teal-soft-border: #9EE3E4;
+  --teal-soft-ink: #0A6769;
 
   /* Accent: Warm Coral / Amber */
-  --coral: #F97316;
-  --coral-hover: #FB923C;
-  --coral-lip: #C2410C;
-  --coral-soft: #FFF7ED;
-  --coral-soft-border: #FED7AA;
-  --coral-soft-ink: #C2410C;
+  --coral: #E86A2C;
+  --coral-hover: #F57C3E;
+  --coral-lip: #B84A16;
+  --coral-soft: #FFF4EC;
+  --coral-soft-border: #FBD0B8;
+  --coral-soft-ink: #B84A16;
 
   /* Accent: Fresh Emerald */
-  --emerald: #10B981;
-  --emerald-hover: #34D399;
-  --emerald-lip: #059669;
-  --emerald-soft: #ECFDF5;
-  --emerald-soft-border: #A7F3D0;
-  --emerald-soft-ink: #047857;
+  --emerald: #159A6E;
+  --emerald-hover: #1EB381;
+  --emerald-lip: #0D7452;
+  --emerald-soft: #ECFBF4;
+  --emerald-soft-border: #A8EBD0;
+  --emerald-soft-ink: #0D7452;
 
   /* Accent: Sunny Amber */
-  --amber: #F59E0B;
-  --amber-lip: #B45309;
-  --amber-soft: #FFFBEB;
-  --amber-soft-border: #FDE68A;
-  --amber-soft-ink: #B45309;
+  --amber: #D99B26;
+  --amber-lip: #A67010;
+  --amber-soft: #FEF8E7;
+  --amber-soft-border: #F5D78E;
+  --amber-soft-ink: #925E08;
 
   /* Neutral Badge */
-  --slate-soft: #F1F5F9;
-  --slate-soft-border: #CBD5E1;
-  --slate-soft-ink: #334155;
+  --slate-soft: #F3EFE6;
+  --slate-soft-border: #D9CEBA;
+  --slate-soft-ink: #3E465C;
 
   /* Focus Ring */
-  --focus-ring: rgba(37, 99, 235, 0.35);
+  --focus-ring: rgba(43, 89, 195, 0.35);
 
   /* Typography */
   --font-display-en: "Fredoka", "Nunito", system-ui, -apple-system, sans-serif;
@@ -98,9 +106,9 @@
 
   /* Shadows / Tactile Lips */
   --shadow-card: 0 4px 0 var(--lip-card);
-  --shadow-card-hover: 0 6px 0 var(--lip-card-hover), 0 12px 24px -10px rgba(15, 23, 42, 0.12);
-  --shadow-floating: 0 18px 40px -12px rgba(15, 23, 42, 0.24);
-  --shadow-nav: 0 3px 0 rgba(207, 217, 229, 0.85);
+  --shadow-card-hover: 0 6px 0 var(--lip-card-hover), 0 12px 24px -10px rgba(27, 36, 64, 0.14);
+  --shadow-floating: 0 18px 40px -12px rgba(27, 36, 64, 0.24);
+  --shadow-nav: 0 3px 0 rgba(221, 210, 190, 0.9);
 
   /* Spacing & Layout */
   --container-max: 1180px;
