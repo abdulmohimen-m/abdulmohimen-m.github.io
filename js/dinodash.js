@@ -104,7 +104,7 @@
 
   function getStudio() {
     var cat = window.MEHO_CATALOG;
-    return (cat && cat.studio) || { name: "Meho Creations", email: "mohimen.atrees@gmail.com" };
+    return (cat && cat.studio) || { name: "Meho Creations", email: "mehocreations.support@gmail.com" };
   }
 
   function updateDocumentTitle(featured, studio) {

@@ -364,7 +364,7 @@
   /* ---------- Support & Copy Email ---------- */
   function syncSupportLinks() {
     var studio = getCatalog().studio || {};
-    var email = studio.email || "mohimen.atrees@gmail.com";
+    var email = studio.email || "mehocreations.support@gmail.com";
     var emailLink = document.getElementById("support-email-link");
     var emailText = document.getElementById("support-email-text");
     var sendBtn = document.getElementById("support-send-btn");
@@ -413,7 +413,7 @@
 
     btn.addEventListener("click", function () {
       var studio = getCatalog().studio || {};
-      var email = studio.email || "mohimen.atrees@gmail.com";
+      var email = studio.email || "mehocreations.support@gmail.com";
 
       if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
         navigator.clipboard.writeText(email).then(

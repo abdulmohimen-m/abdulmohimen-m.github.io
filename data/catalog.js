@@ -7,7 +7,7 @@ window.MEHO_CATALOG = {
   studio: {
     name: "Meho Creations",
     nameAr: "ميهو كريشنز",
-    email: "mohimen.atrees@gmail.com",
+    email: "mehocreations.support@gmail.com",
     itchUrl: "https://meho-creations.itch.io/",
     githubUrl: "https://github.com/abdulmohimen-m",
     tagline: {
