@@ -109,8 +109,9 @@
     var pitch = pick(featured.tagline);
     var detailHref = "./dino-dash/";
 
-    var badgesHtml = (featured.badges || []).map(function (b) {
-      return '<span class="badge ' + badgeClass(b.variant) + '">' + esc(pick(b)) + '</span>';
+    var badgesHtml = (featured.badges || []).map(function (b, idx) {
+      var cls = idx === 0 ? "badge-amber" : "badge-slate";
+      return '<span class="badge ' + cls + '">' + esc(pick(b)) + '</span>';
     }).join("");
 
     var playStoreBtn = "";
@@ -143,7 +144,7 @@
           '<p class="spotlight-text">' + esc(pitch) + '</p>' +
           (badgesHtml ? '<div class="badge-row">' + badgesHtml + '</div>' : '') +
           '<div class="spotlight-actions">' +
-            '<a class="btn btn-primary btn-lg" href="' + esc(detailHref) + '">' +
+            '<a class="btn btn-coral btn-lg" href="' + esc(detailHref) + '">' +
               '<span>' + esc(t("hub.spotlightCta")) + '</span>' +
               ARROW_ICON +
             '</a>' +
@@ -239,10 +240,10 @@
       var cover = assetUrl(game.cover);
 
       var platformBadges = (game.platforms || []).map(function (p) {
-        return '<span class="badge badge-blue">' + esc(platformLabel(p)) + '</span>';
+        return '<span class="badge badge-slate">' + esc(platformLabel(p)) + '</span>';
       }).join("");
 
-      var genreBadge = genre ? '<span class="badge badge-teal">' + esc(genre) + '</span>' : "";
+      var genreBadge = genre ? '<span class="badge badge-slate">' + esc(genre) + '</span>' : "";
 
       var ctaHtml = "";
       if (game.isInternal && game.internalPath) {
@@ -293,12 +294,12 @@
       var cover = tool.cover ? assetUrl(tool.cover) : "";
 
       var tagsHtml = (tool.tags || []).map(function (tag) {
-        return '<span class="badge badge-teal">' + esc(pick(tag)) + '</span>';
+        return '<span class="badge badge-slate">' + esc(pick(tag)) + '</span>';
       }).join("");
 
       var priceBadges = "";
       if (tool.price && tool.price.freeEdition) {
-        priceBadges += '<span class="badge badge-free">' + esc(tool.price.freeEdition) + '</span>';
+        priceBadges += '<span class="badge badge-amber">' + esc(tool.price.freeEdition) + '</span>';
       }
 
       var featuresHtml = (tool.features || []).map(function (feat) {
@@ -308,7 +309,7 @@
       var actions = "";
       if (tool.docsUrl) {
         actions +=
-          '<a class="btn btn-teal btn-sm" href="' + esc(tool.docsUrl) + '" target="_blank" rel="noopener noreferrer">' +
+          '<a class="btn btn-primary btn-sm" href="' + esc(tool.docsUrl) + '" target="_blank" rel="noopener noreferrer">' +
             '<span>' + esc(t("hub.toolOpenSite")) + '</span>' +
             EXTERNAL_ICON +
           '</a>';
@@ -322,7 +323,7 @@
       }
       if (tool.itchUrl) {
         actions +=
-          '<a class="btn btn-coral btn-sm" href="' + esc(tool.itchUrl) + '" target="_blank" rel="noopener noreferrer">' +
+          '<a class="btn btn-secondary btn-sm" href="' + esc(tool.itchUrl) + '" target="_blank" rel="noopener noreferrer">' +
             '<span>' + esc(t("hub.toolViewItch")) + '</span>' +
             EXTERNAL_ICON +
           '</a>';

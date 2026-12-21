@@ -1,82 +1,90 @@
 /* ==========================================================================
-   Meho Creations — Design Tokens (Warm Storybook-Kenney Light)
+   Meho Creations — Design Tokens (Storybook Forest Pine & Terracotta)
+   60% Warm Parchment · 30% Forest Pine & Walnut Ink · 10% Terracotta & Gold
    ========================================================================== */
 
 :root {
-  /* Surfaces */
-  --bg-canvas: #FAF7F0;
+  /* 60% — Warm Parchment Surfaces */
+  --bg-canvas: #FAF6EE;
   --bg-surface: #FFFFFF;
   --bg-surface-soft: #FCF9F2;
-  --bg-surface-tint: #F3ECE0;
+  --bg-surface-tint: #F2EBE0;
   --bg-hero-dot: #DFD5C3;
 
   /* Borders & Tactile Lips */
-  --border-color: #E5DCCB;
-  --border-strong: #CFC2AA;
-  --lip-card: #DDD2BE;
-  --lip-card-hover: #C8B99F;
+  --border-color: #E4DAC8;
+  --border-strong: #CCC0AA;
+  --lip-card: #DBD0BC;
+  --lip-card-hover: #C5B69D;
 
-  /* Ink (Storybook Twilight Navy) */
-  --ink-strong: #1B2440;
-  --ink: #27324F;
-  --ink-muted: #55607A;
-  --ink-subtle: #6E7891;
+  /* Warm Storybook Ink (replaces cold navy) */
+  --ink-strong: #231F1A;
+  --ink: #342E27;
+  --ink-muted: #5F564B;
+  --ink-subtle: #786E62;
   --ink-on-accent: #FFFFFF;
 
-  /* Primary: Royal Indigo (echoes starry pajamas) */
-  --blue: #2B59C3;
-  --blue-hover: #3B6CE0;
-  --blue-lip: #1D3E8F;
-  --blue-soft: #EEF3FF;
-  --blue-soft-border: #C7D7FE;
-  --blue-soft-ink: #1E40AF;
+  /* 30% — Primary Anchor: Storybook Forest Pine (H 170°, S 49%) */
+  --pine: #246A5E;
+  --pine-hover: #2E7D6F;
+  --pine-lip: #194C43;
+  --pine-soft: #EBF5F2;
+  --pine-soft-border: #B5D9D1;
+  --pine-soft-ink: #1B5248;
 
-  /* Accent: Storybook Gold (echoes golden dragon) */
-  --gold: #D99B26;
-  --gold-hover: #EAB03B;
-  --gold-lip: #A67010;
-  --gold-soft: #FEF8E7;
-  --gold-soft-border: #F5D78E;
-  --gold-soft-ink: #925E08;
+  /* Legacy alias mapped cleanly to Forest Pine (zero leftover cobalt) */
+  --blue: var(--pine);
+  --blue-hover: var(--pine-hover);
+  --blue-lip: var(--pine-lip);
+  --blue-soft: var(--pine-soft);
+  --blue-soft-border: var(--pine-soft-border);
+  --blue-soft-ink: var(--pine-soft-ink);
 
-  /* Accent: Playful Teal */
-  --teal: #0F8B8D;
-  --teal-hover: #14A3A5;
-  --teal-lip: #0A6769;
-  --teal-soft: #EEFBFB;
-  --teal-soft-border: #9EE3E4;
-  --teal-soft-ink: #0A6769;
+  /* 10% — Featured / Store Accent: Warm Terracotta Amber (H 22°) */
+  --coral: #D46828;
+  --coral-hover: #E37838;
+  --coral-lip: #A34A17;
+  --coral-soft: #FDF2EA;
+  --coral-soft-border: #F2C9AE;
+  --coral-soft-ink: #9E4614;
 
-  /* Accent: Warm Coral / Amber */
-  --coral: #E86A2C;
-  --coral-hover: #F57C3E;
-  --coral-lip: #B84A16;
-  --coral-soft: #FFF4EC;
-  --coral-soft-border: #FBD0B8;
-  --coral-soft-ink: #B84A16;
+  /* Storybook Antique Gold (Header Trim & Subtle Highlights) */
+  --gold: #C88E26;
+  --gold-hover: #DAA13B;
+  --gold-lip: #966614;
+  --gold-soft: #FBF4E1;
+  --gold-soft-border: #EAD094;
+  --gold-soft-ink: #7F550E;
 
-  /* Accent: Fresh Emerald */
-  --emerald: #159A6E;
-  --emerald-hover: #1EB381;
-  --emerald-lip: #0D7452;
-  --emerald-soft: #ECFBF4;
-  --emerald-soft-border: #A8EBD0;
-  --emerald-soft-ink: #0D7452;
+  /* Align amber with antique gold */
+  --amber: var(--gold);
+  --amber-lip: var(--gold-lip);
+  --amber-soft: var(--gold-soft);
+  --amber-soft-border: var(--gold-soft-border);
+  --amber-soft-ink: var(--gold-soft-ink);
 
-  /* Accent: Sunny Amber */
-  --amber: #D99B26;
-  --amber-lip: #A67010;
-  --amber-soft: #FEF8E7;
-  --amber-soft-border: #F5D78E;
-  --amber-soft-ink: #925E08;
+  /* Harmonized Sage / Moss Secondary Accents */
+  --teal: #2F7D6F;
+  --teal-hover: #3B8F80;
+  --teal-lip: #205B50;
+  --teal-soft: #EDF6F4;
+  --teal-soft-border: #BBDAD3;
+  --teal-soft-ink: #1F5B50;
 
-  /* Neutral Badge */
-  --slate-soft: #F3EFE6;
-  --slate-soft-border: #D9CEBA;
-  --slate-soft-ink: #3E465C;
+  --emerald: #2D7A56;
+  --emerald-hover: #389167;
+  --emerald-lip: #1F5A3E;
+  --emerald-soft: #EEF7F2;
+  --emerald-soft-border: #B9DEC8;
+  --emerald-soft-ink: #1F5A3E;
+
+  /* Quiet Warm Stone Metadata Pills */
+  --slate-soft: #F4EFE6;
+  --slate-soft-border: #DED4C3;
+  --slate-soft-ink: #574E43;
 
   /* Focus Ring */
-  --focus-ring: rgba(43, 89, 195, 0.35);
+  --focus-ring: rgba(36, 106, 94, 0.32);
 
   /* Typography */
   --font-display-en: "Fredoka", "Nunito", system-ui, -apple-system, sans-serif;
@@ -104,11 +112,11 @@
   --radius-xl: 28px;
   --radius-pill: 999px;
 
-  /* Shadows / Tactile Lips */
+  /* Shadows / Tactile Lips (warm charcoal tint) */
   --shadow-card: 0 4px 0 var(--lip-card);
-  --shadow-card-hover: 0 6px 0 var(--lip-card-hover), 0 12px 24px -10px rgba(27, 36, 64, 0.14);
-  --shadow-floating: 0 18px 40px -12px rgba(27, 36, 64, 0.24);
-  --shadow-nav: 0 3px 0 rgba(221, 210, 190, 0.9);
+  --shadow-card-hover: 0 6px 0 var(--lip-card-hover), 0 12px 24px -10px rgba(35, 31, 26, 0.14);
+  --shadow-floating: 0 18px 40px -12px rgba(35, 31, 26, 0.24);
+  --shadow-nav: 0 3px 0 rgba(219, 208, 188, 0.9);
 
   /* Spacing & Layout */
   --container-max: 1180px;

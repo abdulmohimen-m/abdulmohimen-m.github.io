@@ -748,7 +748,7 @@ code {
   width: clamp(200px, 26vw, 310px);
   height: auto;
   display: block;
-  filter: drop-shadow(0 12px 20px rgba(27, 36, 64, 0.14));
+  filter: drop-shadow(0 12px 20px rgba(35, 31, 26, 0.14));
   transition: transform var(--t-base) var(--ease-pop);
 }
 
@@ -854,7 +854,7 @@ code {
   background: var(--coral);
   border: 2px solid var(--coral-lip);
   color: #FFFFFF;
-  box-shadow: 0 3px 0 rgba(184, 74, 22, 0.55);
+  box-shadow: 0 3px 0 rgba(163, 74, 23, 0.5);
   padding: 6px 14px;
   border-radius: var(--radius-pill);
   font-family: var(--font-display);
@@ -1284,7 +1284,7 @@ code {
 .gallery-item:hover {
   transform: translateY(-3px);
   border-color: var(--blue);
-  box-shadow: 0 6px 0 var(--blue-soft-border), 0 10px 20px -10px rgba(37, 99, 235, 0.25);
+  box-shadow: 0 6px 0 var(--blue-soft-border), 0 10px 20px -10px rgba(36, 106, 94, 0.22);
 }
 
 .gallery-thumb {
