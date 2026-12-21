@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meho Creations — Indie Games &amp; Dev Tools</title>
+  <meta name="description" content="Meho Creations is an indie game studio crafting playful arcade games like Dino Dash: Extinction Run and open-source Godot 4 developer tools like GameShell.">
+  <meta property="og:title" content="Meho Creations — Indie Games &amp; Dev Tools">
+  <meta property="og:description" content="Playful indie games, chaotic prehistoric racing with Dino Dash: Extinction Run, and handy Godot 4 tools.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abdulmohimen-m.github.io/">
+  <meta property="og:image" content="https://abdulmohimen-m.github.io/assets/dino-dash/feature.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#2563EB">
+  <link rel="icon" type="image/svg+xml" href="./assets/brand/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Fredoka:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./js/i18n.js"></script>
+</head>
+<body data-root="." data-page="hub">
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <!-- Hero & Featured Spotlight -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-intro">
+          <span class="hero-eyebrow" data-i18n="hub.eyebrow">Indie Game Studio</span>
+          <h1 id="hero-title" class="hero-title" data-i18n="hub.heroTitle">Playful games, built to spark joy.</h1>
+          <p class="hero-subtitle" data-i18n="hub.heroSubtitle">Welcome to Meho Creations — home to colorful arcade games, chaotic multiplayer races, and handy open-source tools for creators.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#games" data-i18n="hub.heroCtaGames">Browse Games</a>
+            <a class="btn btn-coral btn-lg" href="./dino-dash/" data-i18n="hub.heroCtaDino">Explore Dino Dash</a>
+          </div>
+        </div>
+
+        <div id="featured-spotlight" aria-live="polite">
+          <!-- Populated dynamically by js/hub.js from MEHO_CATALOG.featured -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Games Showcase -->
+    <section id="games" class="section" aria-labelledby="games-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-eyebrow" data-i18n="hub.gamesEyebrow">Arcade Catalog</span>
+            <h2 id="games-title" class="section-title" data-i18n="hub.gamesTitle">Games</h2>
+            <p class="section-subtitle" data-i18n="hub.gamesSubtitle">Jump into prehistoric racing chaos or play our published indie releases on itch.io.</p>
+          </div>
+        </div>
+
+        <div id="games-filters" class="filter-bar" role="group" aria-label="Filter games by platform">
+          <!-- Populated dynamically by js/hub.js -->
+        </div>
+
+        <div id="games-grid" class="games-grid">
+          <!-- Populated dynamically by js/hub.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Developer Tools -->
+    <section id="tools" class="section section--alt" aria-labelledby="tools-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-eyebrow section-eyebrow--teal" data-i18n="hub.toolsEyebrow">For Developers</span>
+            <h2 id="tools-title" class="section-title" data-i18n="hub.toolsTitle">Developer Tools</h2>
+            <p class="section-subtitle" data-i18n="hub.toolsSubtitle">Lightweight, open-source helpers crafted while building games.</p>
+          </div>
+        </div>
+
+        <div id="tools-grid" class="tools-grid">
+          <!-- Populated dynamically by js/hub.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Support & Connect -->
+    <section id="support" class="section" aria-labelledby="support-title">
+      <div class="container">
+        <div class="support-card" id="support-card">
+          <div class="support-copy">
+            <span class="section-eyebrow section-eyebrow--emerald" data-i18n="hub.supportEyebrow">Say Hello</span>
+            <h2 id="support-title" data-i18n="hub.supportTitle">Support &amp; Connect</h2>
+            <p data-i18n="hub.supportSubtitle">Questions about Dino Dash, bug reports, press inquiries, or feedback? Reach out anytime.</p>
+
+            <div class="support-email-row">
+              <a id="support-email-link" class="email-chip" href="mailto:mohimen.atrees@gmail.com">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <path d="M3 7l9 6 9-6"/>
+                </svg>
+                <span id="support-email-text">mohimen.atrees@gmail.com</span>
+              </a>
+              <button type="button" id="copy-email-btn" class="btn btn-teal btn-sm">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="11" height="11" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span id="copy-email-label" data-i18n="hub.copyEmail">Copy Email</span>
+              </button>
+              <a id="support-send-btn" class="btn btn-primary btn-sm" href="mailto:mohimen.atrees@gmail.com" data-i18n="hub.sendEmail">Send Email</a>
+            </div>
+            <p id="copy-email-feedback" class="copy-feedback" role="status" aria-live="polite" style="margin-top: 10px; min-height: 1.2em;"></p>
+          </div>
+
+          <div class="support-links">
+            <a id="support-itch-link" class="btn btn-coral btn-block" href="https://meho-creations.itch.io/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="6" width="20" height="12" rx="4"/>
+                <path d="M6 12h4M8 10v4"/>
+                <circle cx="15.5" cy="10.5" r="1"/>
+                <circle cx="17.5" cy="13.5" r="1"/>
+              </svg>
+              <span data-i18n="hub.visitItch">Follow on itch.io</span>
+            </a>
+            <a id="support-github-link" class="btn btn-secondary btn-block" href="https://github.com/abdulmohimen-m" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.34 9.34 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.6.69.49A10.24 10.24 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/>
+              </svg>
+              <span data-i18n="hub.visitGithub">View GitHub</span>
+            </a>
+            <a class="btn btn-emerald btn-block" href="./privacy/">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2l8 4v6c0 5-3.4 9.4-8 10-4.6-.6-8-5-8-10V6l8-4z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+              <span data-i18n="hub.readPrivacy">Privacy Policy</span>
+            </a>
+            <a class="btn btn-ghost btn-block" href="./dino-dash/">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="M13 6l6 6-6 6"/>
+              </svg>
+              <span data-i18n="hub.spotlightCta">Explore Dino Dash</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="./data/catalog.js"></script>
+  <script src="./js/chrome.js"></script>
+  <script src="./js/hub.js"></script>
+</body>
+</html>

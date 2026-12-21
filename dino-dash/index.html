@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dino Dash: Extinction Run — Meho Creations</title>
+  <meta name="description" content="Eat nuclear chilies, belly-flop friends off bridges, and outrun lava! Explore Dino Dash: Extinction Run by Meho Creations — coming soon to Google Play and available on itch.io.">
+  <meta property="og:title" content="Dino Dash: Extinction Run — Meho Creations">
+  <meta property="og:description" content="A hand-inked, chaotic 2.5D slapstick arcade racer across 12 prehistoric biomes with 8 wacky racers, fiery chili boosts, and full English &amp; Arabic support.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../assets/dino-dash/feature.webp">
+  <meta name="theme-color" content="#F4F6F9">
+  <link rel="icon" type="image/svg+xml" href="../assets/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="../assets/dino-dash/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Fredoka:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/i18n.js"></script>
+</head>
+<body data-root=".." data-page="dino-dash">
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <!-- Hero Banner -->
+    <section class="game-hero" aria-labelledby="dino-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../" data-i18n="dino.breadcrumbHome">Meho Creations</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" data-i18n="dino.breadcrumbCurrent">Dino Dash: Extinction Run</span>
+        </nav>
+
+        <div id="dino-hero"></div>
+      </div>
+    </section>
+
+    <!-- Action Highlights (Animated GIFs) -->
+    <section class="section" id="highlights" aria-labelledby="highlights-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-eyebrow section-eyebrow--coral" data-i18n="dino.gifsEyebrow">In Motion</span>
+            <h2 class="section-title" id="highlights-title" data-i18n="dino.gifsTitle">Action Highlights</h2>
+            <p class="section-subtitle" data-i18n="dino.gifsSubtitle">Wild power-ups, seismic belly flops, and zero-mercy dino kart chaos.</p>
+          </div>
+        </div>
+        <div id="dino-gifs-grid" class="gifs-grid"></div>
+      </div>
+    </section>
+
+    <!-- Key Features Grid -->
+    <section class="section section--alt" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-eyebrow section-eyebrow--teal" data-i18n="dino.featuresEyebrow">What's Inside</span>
+            <h2 class="section-title" id="features-title" data-i18n="dino.featuresTitle">Key Features</h2>
+            <p class="section-subtitle" data-i18n="dino.featuresSubtitle">Fast, readable arcade action tuned for quick rounds with friends or solo runs.</p>
+          </div>
+        </div>
+        <div id="dino-features-grid" class="features-grid"></div>
+      </div>
+    </section>
+
+    <!-- Screenshot Gallery -->
+    <section class="section" id="screenshots" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-eyebrow" data-i18n="dino.galleryEyebrow">Screenshots</span>
+            <h2 class="section-title" id="gallery-title" data-i18n="dino.galleryTitle">Inside the Race</h2>
+            <p class="section-subtitle" data-i18n="dino.gallerySubtitle">Click any screenshot to inspect it full screen.</p>
+          </div>
+        </div>
+        <div id="dino-gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Support & Privacy Card -->
+    <section class="section section--alt" id="dino-support" aria-labelledby="dino-support-title">
+      <div class="container">
+        <div class="support-card">
+          <div class="support-copy">
+            <h2 id="dino-support-title" data-i18n="dino.supportTitle">Need help with Dino Dash?</h2>
+            <p data-i18n="dino.supportSubtitle">Read our Google Play privacy policy or email our support inbox directly.</p>
+            <div class="support-email-row">
+              <span class="email-chip" id="dino-support-email">mohimen.atrees@gmail.com</span>
+            </div>
+          </div>
+          <div class="support-links">
+            <a class="btn btn-primary" href="../privacy/" data-i18n="dino.supportPrivacy">Read Privacy Policy</a>
+            <a class="btn btn-teal" href="mailto:mohimen.atrees@gmail.com" data-i18n="dino.supportEmail">Contact Support</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Accessible Screenshot Lightbox -->
+  <div id="dino-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Screenshot viewer" data-i18n-aria="lightbox.dialogLabel">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog" role="document">
+      <div class="lightbox-topbar">
+        <span class="lightbox-counter" id="lightbox-counter" aria-live="polite">1 / 7</span>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close screenshot viewer" data-i18n-aria="lightbox.close">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12"/>
+            <path d="M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous screenshot" data-i18n-aria="lightbox.prev">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </button>
+        <img id="lightbox-img" class="lightbox-img" src="" alt="">
+        <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next screenshot" data-i18n-aria="lightbox.next">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-footer">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="../data/catalog.js"></script>
+  <script src="../js/chrome.js"></script>
+  <script src="../js/dinodash.js"></script>
+</body>
+</html>
