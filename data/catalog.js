@@ -19,7 +19,7 @@ window.MEHO_CATALOG = {
   featured: {
     id: "dino-dash",
     slug: "dino-dash-extinction-run",
-    packageId: "com.antigravity.dinodash",
+    packageId: "com.mehocreations.dinodash",
     playStoreUrl: "", // Leave empty while Google Play listing is Coming Soon
     itchUrl: "https://meho-creations.itch.io/dino-dash-extinction-run",
     title: {

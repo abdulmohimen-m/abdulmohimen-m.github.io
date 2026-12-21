@@ -129,7 +129,7 @@
       "privacy.eyebrow": "Google Play Compliance",
       "privacy.title": "Privacy Policy",
       "privacy.effectiveBadge": "Effective: December 21, 2026",
-      "privacy.packageBadge": "Package: com.antigravity.dinodash",
+      "privacy.packageBadge": "Package: com.mehocreations.dinodash & .demo",
 
       // 404 Page
       "notfound.title": "Page Not Found",
@@ -257,7 +257,7 @@
       "privacy.eyebrow": "التوافق مع Google Play",
       "privacy.title": "سياسة الخصوصية",
       "privacy.effectiveBadge": "تاريخ السريان: 21 ديسمبر 2026",
-      "privacy.packageBadge": "المعرّف: com.antigravity.dinodash",
+      "privacy.packageBadge": "المعرّف: com.mehocreations.dinodash و .demo",
 
       // 404 Page
       "notfound.title": "الصفحة غير موجودة",

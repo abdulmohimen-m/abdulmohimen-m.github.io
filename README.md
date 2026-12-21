@@ -38,7 +38,7 @@ Open `data/catalog.js` and fill in `MEHO_CATALOG.featured.playStoreUrl`:
 ```js
 featured: {
   id: "dino-dash",
-  playStoreUrl: "https://play.google.com/store/apps/details?id=com.antigravity.dinodash",
+  playStoreUrl: "https://play.google.com/store/apps/details?id=com.mehocreations.dinodash",
   ...
 }
 ```
