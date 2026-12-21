@@ -217,18 +217,6 @@
     }
   }
 
-  function renderPriceCornerBadge(price) {
-    if (!price) return "";
-    if (price.isFree) {
-      return '<span class="badge badge-free card-corner-badge">' + esc(t("hub.badgeFree")) + '</span>';
-    }
-    var label = price.current || "";
-    if (price.sale) {
-      label += " · " + price.sale;
-    }
-    return '<span class="badge badge-coral badge-price card-corner-badge" dir="ltr"><bdi dir="ltr">' + esc(label) + '</bdi></span>';
-  }
-
   function renderGames() {
     var mount = document.getElementById("games-grid");
     if (!mount) return;
@@ -275,7 +263,6 @@
       return (
         '<article class="card card--interactive">' +
           '<div class="card-media">' +
-            renderPriceCornerBadge(game.price) +
             '<img src="' + esc(cover) + '" alt="' + esc(title) + '" width="315" height="250" loading="lazy" decoding="async">' +
           '</div>' +
           '<div class="card-body">' +
@@ -310,14 +297,8 @@
       }).join("");
 
       var priceBadges = "";
-      if (tool.price) {
-        if (tool.price.freeEdition) {
-          priceBadges += '<span class="badge badge-free">' + esc(tool.price.freeEdition) + '</span>';
-        }
-        if (tool.price.current) {
-          var pText = tool.price.current + (tool.price.sale ? " · " + tool.price.sale : "");
-          priceBadges += '<span class="badge badge-amber badge-price" dir="ltr"><bdi dir="ltr">' + esc(pText) + '</bdi></span>';
-        }
+      if (tool.price && tool.price.freeEdition) {
+        priceBadges += '<span class="badge badge-free">' + esc(tool.price.freeEdition) + '</span>';
       }
 
       var featuresHtml = (tool.features || []).map(function (feat) {

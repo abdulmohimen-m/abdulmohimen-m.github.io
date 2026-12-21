@@ -159,9 +159,6 @@
     var itchActionHtml = "";
     if (itchUrl) {
       var itchLabel = lang === "ar" ? "العب / احصل عليها على itch.io" : "Get on itch.io";
-      if (featured.price && featured.price.current && !featured.price.isFree) {
-        itchLabel += " (" + featured.price.current + ")";
-      }
       itchActionHtml =
         '<a class="btn btn-coral btn-lg" href="' + esc(itchUrl) + '" target="_blank" rel="noopener noreferrer">' +
           ICON_PLAY +
