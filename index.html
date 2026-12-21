@@ -25,8 +25,8 @@
   <header id="site-header"></header>
 
   <main id="main-content">
-    <!-- Hero & Featured Spotlight -->
-    <section class="hero" aria-labelledby="hero-title">
+    <!-- Hero & Flagship Release -->
+    <section id="releases" class="hero" aria-labelledby="hero-title">
       <div class="container">
         <div class="hero-top">
           <div class="hero-intro">
@@ -34,8 +34,8 @@
             <h1 id="hero-title" class="hero-title" data-i18n="hub.heroTitle">Playful games, built to spark joy.</h1>
             <p class="hero-subtitle" data-i18n="hub.heroSubtitle">Welcome to Meho Creations — home to colorful arcade games, chaotic multiplayer races, and handy open-source tools for creators.</p>
             <div class="hero-actions">
-              <a class="btn btn-primary btn-lg" href="#games" data-i18n="hub.heroCtaGames">Browse Games</a>
-              <a class="btn btn-secondary btn-lg" href="./dino-dash/" data-i18n="hub.heroCtaDino">Explore Dino Dash</a>
+              <a class="btn btn-primary btn-lg" href="./dino-dash/" data-i18n="hub.heroCtaDino">Explore Dino Dash</a>
+              <a class="btn btn-secondary btn-lg" href="#jams" data-i18n="hub.heroCtaJams">Browse Game Jams</a>
             </div>
           </div>
           <div class="hero-mascot">
@@ -46,32 +46,16 @@
         <div id="featured-spotlight" aria-live="polite">
           <!-- Populated dynamically by js/hub.js from MEHO_CATALOG.featured -->
         </div>
-      </div>
-    </section>
 
-    <!-- Games Showcase -->
-    <section id="games" class="section" aria-labelledby="games-title">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-header-copy">
-            <span class="section-eyebrow" data-i18n="hub.gamesEyebrow">Arcade Catalog</span>
-            <h2 id="games-title" class="section-title" data-i18n="hub.gamesTitle">Games</h2>
-            <p class="section-subtitle" data-i18n="hub.gamesSubtitle">Jump into prehistoric racing chaos or play our published indie releases on itch.io.</p>
-          </div>
-        </div>
-
-        <div id="games-filters" class="filter-bar" role="group" aria-label="Filter games by platform">
-          <!-- Populated dynamically by js/hub.js -->
-        </div>
-
-        <div id="games-grid" class="games-grid">
-          <!-- Populated dynamically by js/hub.js -->
+        <div id="more-releases-wrap" class="more-releases-wrap" hidden>
+          <h2 class="section-title" data-i18n="hub.moreReleasesTitle">More Polished Releases</h2>
+          <div id="more-releases-grid" class="games-grid"></div>
         </div>
       </div>
     </section>
 
     <!-- Developer Tools -->
-    <section id="tools" class="section section--alt" aria-labelledby="tools-title">
+    <section id="tools" class="section" aria-labelledby="tools-title">
       <div class="container">
         <div class="section-header">
           <div class="section-header-copy">
@@ -82,6 +66,33 @@
         </div>
 
         <div id="tools-grid" class="tools-grid">
+          <!-- Populated dynamically by js/hub.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Game Jams & Experiments -->
+    <section id="jams" class="section section--alt" aria-labelledby="jams-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-eyebrow" data-i18n="hub.jamsEyebrow">Game Jams &amp; Prototypes</span>
+            <h2 id="jams-title" class="section-title" data-i18n="hub.jamsTitle">Game Jams &amp; Experiments</h2>
+            <p class="section-subtitle" data-i18n="hub.jamsSubtitle">Weekend jam entries and quick prototypes — playable free in your browser on itch.io.</p>
+          </div>
+          <div class="jams-header-action">
+            <a class="btn btn-secondary btn-sm" href="https://meho-creations.itch.io/" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="hub.jamsMoreItch">All on itch.io</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 4h6v6"/>
+                <path d="M20 4L10 14"/>
+                <path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div id="jams-grid" class="jams-grid">
           <!-- Populated dynamically by js/hub.js -->
         </div>
       </div>

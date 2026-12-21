@@ -203,6 +203,7 @@ window.MEHO_CATALOG = {
   games: [
     {
       id: "dino-dash",
+      tier: "release",
       title: { en: "Dino Dash: Extinction Run", ar: "داينو داش: سباق الانقراض" },
       summary: {
         en: "Eat nuclear chilies, belly-flop friends off bridges, and outrun lava! 65 million years of bad decisions in 60 seconds.",
@@ -226,6 +227,7 @@ window.MEHO_CATALOG = {
     },
     {
       id: "peace-was-never-that-hard",
+      tier: "jam",
       title: { en: "Peace Was Never That Hard", ar: "السلام لم يكن بهذه الصعوبة" },
       summary: {
         en: "Good intentions. Terrible cosmic motor skills. Survive 5 first-contact missions without launching the Ambassador!",
@@ -248,6 +250,7 @@ window.MEHO_CATALOG = {
     },
     {
       id: "shellshock-catch",
+      tier: "jam",
       title: { en: "Shellshock & Catch", ar: "شيل شوك آند كاتش" },
       summary: {
         en: "Catch your grumpy acorn partner mid-flight to supercharge every bounce in a twilight woodland arena!",
@@ -270,6 +273,7 @@ window.MEHO_CATALOG = {
     },
     {
       id: "stitch-the-abyss",
+      tier: "jam",
       title: { en: "Stitch the Abyss", ar: "خيط الهاوية" },
       summary: {
         en: "A tense horror survival tale about a corrupted cloth that stitches wounds shut — best played fullscreen with headphones.",
@@ -291,6 +295,7 @@ window.MEHO_CATALOG = {
     },
     {
       id: "overclocked",
+      tier: "jam",
       title: { en: "Overclocked", ar: "أوفركلوكد" },
       summary: {
         en: "Crank a massive rotor to power an entire city on beat while juggling sudden emergencies and power surges.",
@@ -312,6 +317,7 @@ window.MEHO_CATALOG = {
     },
     {
       id: "tutti-tides",
+      tier: "jam",
       title: { en: "Tutti Tides", ar: "توتي تايدز" },
       summary: {
         en: "Run a cozy tropical beachside juice shack — forage fruit, blend refreshing drinks, and serve thirsty beachgoers.",
@@ -333,6 +339,7 @@ window.MEHO_CATALOG = {
     },
     {
       id: "chamber-3",
+      tier: "jam",
       title: { en: "Chamber 3", ar: "الغرفة 3" },
       summary: {
         en: "Match 3 meets claustrophobic horror escape — every match aligns valves and gears to hold back rising water.",
@@ -354,6 +361,7 @@ window.MEHO_CATALOG = {
     },
     {
       id: "snowrush",
+      tier: "jam",
       title: { en: "Snow Rush", ar: "سباق الثلج" },
       summary: {
         en: "A fast-paced endless runner where you steer a rolling snowball around obstacles to reach the farthest distance.",

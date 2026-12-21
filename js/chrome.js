@@ -84,9 +84,10 @@
   function getNavItems() {
     var page = getPage();
     return [
-      { key: "nav.games", href: resolvePath("#games"), active: page === "hub" },
+      { key: "nav.releases", href: resolvePath("#releases"), active: page === "hub" },
       { key: "nav.dinoDash", href: resolvePath("dino-dash/"), active: page === "dino-dash" },
       { key: "nav.tools", href: resolvePath("#tools"), active: false },
+      { key: "nav.jams", href: resolvePath("#jams"), active: false },
       { key: "nav.privacy", href: resolvePath("privacy/"), active: page === "privacy" },
       { key: "nav.support", href: resolvePath("#support"), active: false }
     ];

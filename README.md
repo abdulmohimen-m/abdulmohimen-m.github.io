@@ -53,6 +53,7 @@ Leaving `playStoreUrl` empty (`""`) automatically shows **Google Play — Coming
 ```js
 {
   id: "my-new-game",
+  tier: "release", // "release" for polished releases, "jam" for Game Jams & Experiments
   title: { en: "My New Game", ar: "لعبتي الجديدة" },
   summary: {
     en: "One short sentence describing the game.",

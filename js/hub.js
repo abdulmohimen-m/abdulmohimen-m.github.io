@@ -218,48 +218,35 @@
     }
   }
 
-  function renderGames() {
-    var mount = document.getElementById("games-grid");
-    if (!mount) return;
+  function renderMoreReleases() {
+    var wrap = document.getElementById("more-releases-wrap");
+    var mount = document.getElementById("more-releases-grid");
+    if (!wrap || !mount) return;
 
     var games = getCatalog().games || [];
-    var filtered = games.filter(function (g) {
-      if (activeFilter === "all") return true;
-      return Array.isArray(g.platforms) && g.platforms.indexOf(activeFilter) !== -1;
+    var releases = games.filter(function (g) {
+      return g.tier === "release" && !g.isFeatured;
     });
 
-    if (!filtered.length) {
-      mount.innerHTML = '<div class="empty-state">' + esc(t("hub.filterEmpty")) + '</div>';
+    if (!releases.length) {
+      wrap.hidden = true;
+      mount.innerHTML = "";
       return;
     }
 
-    mount.innerHTML = filtered.map(function (game) {
+    wrap.hidden = false;
+    mount.innerHTML = releases.map(function (game) {
       var title = pick(game.title);
       var summary = pick(game.summary);
       var genre = pick(game.genre);
       var cover = assetUrl(game.cover);
-
       var platformBadges = (game.platforms || []).map(function (p) {
         return '<span class="badge badge-slate">' + esc(platformLabel(p)) + '</span>';
       }).join("");
-
       var genreBadge = genre ? '<span class="badge badge-slate">' + esc(genre) + '</span>' : "";
-
-      var ctaHtml = "";
-      if (game.isInternal && game.internalPath) {
-        ctaHtml =
-          '<a class="btn btn-primary btn-sm" href="' + esc(assetUrl(game.internalPath)) + '">' +
-            '<span>' + esc(t("hub.ctaViewGame")) + '</span>' +
-            ARROW_ICON +
-          '</a>';
-      } else {
-        var targetUrl = game.url || game.itchUrl || "#";
-        ctaHtml =
-          '<a class="btn btn-coral btn-sm" href="' + esc(targetUrl) + '" target="_blank" rel="noopener noreferrer">' +
-            '<span>' + esc(t("hub.ctaPlayItch")) + '</span>' +
-            EXTERNAL_ICON +
-          '</a>';
-      }
+      var ctaHtml = game.isInternal && game.internalPath
+        ? '<a class="btn btn-primary btn-sm" href="' + esc(assetUrl(game.internalPath)) + '"><span>' + esc(t("hub.ctaViewGame")) + '</span>' + ARROW_ICON + '</a>'
+        : '<a class="btn btn-coral btn-sm" href="' + esc(game.url || game.itchUrl || "#") + '" target="_blank" rel="noopener noreferrer"><span>' + esc(t("hub.ctaPlayItch")) + '</span>' + EXTERNAL_ICON + '</a>';
 
       return (
         '<article class="card card--interactive">' +
@@ -271,6 +258,54 @@
             '<p class="card-text">' + esc(summary) + '</p>' +
             '<div class="badge-row">' + genreBadge + platformBadges + '</div>' +
             '<div class="card-footer">' + ctaHtml + '</div>' +
+          '</div>' +
+        '</article>'
+      );
+    }).join("");
+  }
+
+  function renderJams() {
+    var mount = document.getElementById("jams-grid");
+    if (!mount) return;
+
+    var games = getCatalog().games || [];
+    var jams = games.filter(function (g) {
+      return g.tier === "jam" || (!g.tier && !g.isFeatured);
+    });
+
+    if (!jams.length) {
+      mount.innerHTML = '<div class="empty-state">' + esc(t("hub.filterEmpty")) + '</div>';
+      return;
+    }
+
+    mount.innerHTML = jams.map(function (game) {
+      var title = pick(game.title);
+      var summary = pick(game.summary);
+      var genre = pick(game.genre);
+      var cover = assetUrl(game.cover);
+
+      var platformBadges = (game.platforms || []).map(function (p) {
+        return '<span class="badge badge-slate">' + esc(platformLabel(p)) + '</span>';
+      }).join("");
+
+      var genreBadge = genre ? '<span class="badge badge-slate">' + esc(genre) + '</span>' : "";
+      var targetUrl = game.url || game.itchUrl || "#";
+
+      return (
+        '<article class="card card--interactive jam-card">' +
+          '<div class="card-media">' +
+            '<img src="' + esc(cover) + '" alt="' + esc(title) + '" width="315" height="220" loading="lazy" decoding="async">' +
+          '</div>' +
+          '<div class="card-body">' +
+            '<h3 class="card-title">' + esc(title) + '</h3>' +
+            '<p class="card-text">' + esc(summary) + '</p>' +
+            '<div class="badge-row">' + genreBadge + platformBadges + '</div>' +
+            '<div class="card-footer">' +
+              '<a class="btn btn-secondary btn-sm" href="' + esc(targetUrl) + '" target="_blank" rel="noopener noreferrer">' +
+                '<span>' + esc(t("hub.ctaPlayItch")) + '</span>' +
+                EXTERNAL_ICON +
+              '</a>' +
+            '</div>' +
           '</div>' +
         '</article>'
       );
@@ -437,9 +472,9 @@
 
   function renderAll() {
     renderSpotlight();
-    renderFilters();
-    renderGames();
+    renderMoreReleases();
     renderTools();
+    renderJams();
     syncSupportLinks();
   }
 

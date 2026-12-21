@@ -17,6 +17,8 @@
 
       // Navbar
       "nav.games": "Games",
+      "nav.releases": "Releases",
+      "nav.jams": "Game Jams",
       "nav.dinoDash": "Dino Dash",
       "nav.tools": "Tools",
       "nav.privacy": "Privacy",
@@ -40,8 +42,14 @@
       "hub.heroSubtitle": "Welcome to Meho Creations — home to colorful arcade games, chaotic multiplayer races, and handy open-source tools for creators.",
       "hub.heroCtaGames": "Browse Games",
       "hub.heroCtaDino": "Explore Dino Dash",
-      "hub.spotlightBadge": "Featured Game",
+      "hub.heroCtaJams": "Browse Game Jams",
+      "hub.spotlightBadge": "Flagship Release",
       "hub.spotlightCta": "Explore Dino Dash",
+      "hub.moreReleasesTitle": "More Polished Releases",
+      "hub.jamsEyebrow": "Game Jams & Prototypes",
+      "hub.jamsTitle": "Game Jams & Experiments",
+      "hub.jamsSubtitle": "Weekend jam entries and quick prototypes — playable free in your browser on itch.io.",
+      "hub.jamsMoreItch": "All on itch.io",
       "hub.playStoreSoon": "Google Play — Coming Soon",
       "hub.playStoreLive": "Get it on Google Play",
 
@@ -137,6 +145,8 @@
 
       // Navbar
       "nav.games": "الألعاب",
+      "nav.releases": "الإصدارات",
+      "nav.jams": "ألعاب الجيم جام",
       "nav.dinoDash": "داينو داش",
       "nav.tools": "الأدوات",
       "nav.privacy": "الخصوصية",
@@ -160,8 +170,14 @@
       "hub.heroSubtitle": "أهلاً بك في Meho Creations — بيت ألعاب الآركيد الملوّنة، وسباقات اللاعبين المتعددين، وأدوات التطوير مفتوحة المصدر.",
       "hub.heroCtaGames": "تصفح الألعاب",
       "hub.heroCtaDino": "اكتشف داينو داش",
-      "hub.spotlightBadge": "اللعبة المميزة",
+      "hub.heroCtaJams": "تصفح ألعاب الجيم جام",
+      "hub.spotlightBadge": "الإصدار الرئيسي",
       "hub.spotlightCta": "اكتشف داينو داش",
+      "hub.moreReleasesTitle": "إصدارات كاملة أخرى",
+      "hub.jamsEyebrow": "جيم جام وتجارب",
+      "hub.jamsTitle": "ألعاب الجيم جام والتجارب",
+      "hub.jamsSubtitle": "مشاريع سريعة من مسابقات الجيم جام ونماذج تجريبية — يمكنك لعبها مجاناً في المتصفح على itch.io.",
+      "hub.jamsMoreItch": "الكل على itch.io",
       "hub.playStoreSoon": "Google Play — قريبًا",
       "hub.playStoreLive": "احصل عليها من Google Play",
 
