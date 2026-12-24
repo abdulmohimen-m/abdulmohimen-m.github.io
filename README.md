@@ -39,11 +39,12 @@ Open `data/catalog.js` and fill in `MEHO_CATALOG.featured.playStoreUrl`:
 featured: {
   id: "dino-dash",
   playStoreUrl: "https://play.google.com/store/apps/details?id=com.mehocreations.dinodash",
+  demoPlayStoreUrl: "https://play.google.com/store/apps/details?id=com.mehocreations.dinodash.demo",
   ...
 }
 ```
 
-Leaving `playStoreUrl` empty (`""`) automatically shows **Google Play — Coming Soon** on both `/` and `/dino-dash/`. Setting it switches both pages to a live **Get it on Google Play** button.
+Leaving both `playStoreUrl` and `demoPlayStoreUrl` empty (`""`) shows **Google Play — Coming Soon** on both `/` and `/dino-dash/`. Setting `demoPlayStoreUrl` activates **Try Free Lite on Google Play**, and setting `playStoreUrl` activates the Full Game button too.
 
 ### Adding a New Game
 

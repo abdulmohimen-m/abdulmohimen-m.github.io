@@ -115,9 +115,27 @@
     }).join("");
 
     var playStoreBtn = "";
-    if (featured.playStoreUrl) {
+    var demoUrl = String(featured.demoPlayStoreUrl || "").trim();
+    var fullUrl = String(featured.playStoreUrl || "").trim();
+    if (demoUrl && fullUrl) {
       playStoreBtn =
-        '<a class="btn btn-emerald btn-lg" href="' + esc(featured.playStoreUrl) + '" target="_blank" rel="noopener noreferrer">' +
+        '<a class="btn btn-primary btn-lg" href="' + esc(demoUrl) + '" target="_blank" rel="noopener noreferrer">' +
+          PLAY_ICON +
+          '<span>' + esc(t("hub.playStoreDemoLive")) + '</span>' +
+        '</a>' +
+        '<a class="btn btn-secondary btn-lg" href="' + esc(fullUrl) + '" target="_blank" rel="noopener noreferrer">' +
+          PLAY_ICON +
+          '<span>' + esc(t("hub.playStoreFullLive")) + '</span>' +
+        '</a>';
+    } else if (demoUrl) {
+      playStoreBtn =
+        '<a class="btn btn-primary btn-lg" href="' + esc(demoUrl) + '" target="_blank" rel="noopener noreferrer">' +
+          PLAY_ICON +
+          '<span>' + esc(t("hub.playStoreDemoLive")) + '</span>' +
+        '</a>';
+    } else if (fullUrl) {
+      playStoreBtn =
+        '<a class="btn btn-emerald btn-lg" href="' + esc(fullUrl) + '" target="_blank" rel="noopener noreferrer">' +
           PLAY_ICON +
           '<span>' + esc(t("hub.playStoreLive")) + '</span>' +
         '</a>';

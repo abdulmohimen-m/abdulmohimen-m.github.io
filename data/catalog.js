@@ -20,7 +20,9 @@ window.MEHO_CATALOG = {
     id: "dino-dash",
     slug: "dino-dash-extinction-run",
     packageId: "com.mehocreations.dinodash",
-    playStoreUrl: "", // Leave empty while Google Play listing is Coming Soon
+    demoPackageId: "com.mehocreations.dinodash.demo",
+    playStoreUrl: "", // Full Paid Game URL (leave empty while Coming Soon)
+    demoPlayStoreUrl: "", // Free 1-Track Lite Demo URL (leave empty while Coming Soon)
     itchUrl: "https://meho-creations.itch.io/dino-dash-extinction-run",
     title: {
       en: "Dino Dash: Extinction Run",

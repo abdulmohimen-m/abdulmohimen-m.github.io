@@ -123,6 +123,7 @@
     var tagline = pick(featured.tagline);
     var summary = pick(featured.summary);
     var playStoreUrl = String(featured.playStoreUrl || "").trim();
+    var demoPlayStoreUrl = String(featured.demoPlayStoreUrl || "").trim();
     var itchUrl = String(featured.itchUrl || "").trim();
 
     var badgesHtml = (featured.badges || []).map(function (badge) {
@@ -142,7 +143,23 @@
     }).join("");
 
     var playStoreActionHtml;
-    if (playStoreUrl) {
+    if (demoPlayStoreUrl && playStoreUrl) {
+      playStoreActionHtml =
+        '<a class="btn btn-primary btn-lg" href="' + esc(demoPlayStoreUrl) + '" target="_blank" rel="noopener noreferrer">' +
+          ICON_ANDROID +
+          '<span>' + esc(t("dino.playStoreDemoLive", "Try Free Lite on Google Play")) + '</span>' +
+        '</a>' +
+        '<a class="btn btn-secondary btn-lg" href="' + esc(playStoreUrl) + '" target="_blank" rel="noopener noreferrer">' +
+          ICON_ANDROID +
+          '<span>' + esc(t("dino.playStoreFullLive", "Full Game on Google Play")) + '</span>' +
+        '</a>';
+    } else if (demoPlayStoreUrl) {
+      playStoreActionHtml =
+        '<a class="btn btn-primary btn-lg" href="' + esc(demoPlayStoreUrl) + '" target="_blank" rel="noopener noreferrer">' +
+          ICON_ANDROID +
+          '<span>' + esc(t("dino.playStoreDemoLive", "Try Free Lite on Google Play")) + '</span>' +
+        '</a>';
+    } else if (playStoreUrl) {
       playStoreActionHtml =
         '<a class="btn btn-emerald btn-lg" href="' + esc(playStoreUrl) + '" target="_blank" rel="noopener noreferrer">' +
           ICON_ANDROID +

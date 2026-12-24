@@ -52,6 +52,8 @@
       "hub.jamsMoreItch": "All on itch.io",
       "hub.playStoreSoon": "Google Play — Coming Soon",
       "hub.playStoreLive": "Get it on Google Play",
+      "hub.playStoreDemoLive": "Try Free Lite on Google Play",
+      "hub.playStoreFullLive": "Full Game on Google Play",
 
       // Hub Games Section
       "hub.gamesEyebrow": "Arcade Catalog",
@@ -100,6 +102,8 @@
       "dino.badgeBilingual": "EN / AR Support",
       "dino.playStoreSoon": "Google Play — Coming Soon",
       "dino.playStoreLive": "Get it on Google Play",
+      "dino.playStoreDemoLive": "Try Free Lite on Google Play",
+      "dino.playStoreFullLive": "Full Game on Google Play",
       "dino.gifsEyebrow": "In Motion",
       "dino.gifsTitle": "Action Highlights",
       "dino.gifsSubtitle": "Wild power-ups, seismic belly flops, and zero-mercy dino kart chaos.",
@@ -180,6 +184,8 @@
       "hub.jamsMoreItch": "الكل على itch.io",
       "hub.playStoreSoon": "Google Play — قريبًا",
       "hub.playStoreLive": "احصل عليها من Google Play",
+      "hub.playStoreDemoLive": "جرّب النسخة المجانية على Google Play",
+      "hub.playStoreFullLive": "النسخة الكاملة على Google Play",
 
       // Hub Games Section
       "hub.gamesEyebrow": "كتالوج الآركيد",
@@ -228,6 +234,8 @@
       "dino.badgeBilingual": "يدعم العربية والإنجليزية",
       "dino.playStoreSoon": "Google Play — قريبًا",
       "dino.playStoreLive": "احصل عليها من Google Play",
+      "dino.playStoreDemoLive": "جرّب النسخة المجانية على Google Play",
+      "dino.playStoreFullLive": "النسخة الكاملة على Google Play",
       "dino.gifsEyebrow": "لقطات متحركة",
       "dino.gifsTitle": "أبرز لحظات الأكشن",
       "dino.gifsSubtitle": "قدرات جنونية وقفزات ساحقة وفوضى سباقات لا تهدأ.",
