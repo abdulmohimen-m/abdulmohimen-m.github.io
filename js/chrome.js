@@ -188,6 +188,7 @@
     var homeHref = resolvePath("");
     var logoSrc = resolvePath("assets/brand/mascot-full.webp");
     var privacyHref = resolvePath("privacy/");
+    var termsHref = resolvePath("terms/");
 
     mount.innerHTML =
       '<div class="site-footer">' +
@@ -204,6 +205,7 @@
               '<li><a class="footer-link" href="' + esc(studio.itchUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t("footer.itch")) + '</a></li>' +
               '<li><a class="footer-link" href="' + esc(studio.githubUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t("footer.github")) + '</a></li>' +
               '<li><a class="footer-link" href="' + esc(privacyHref) + '">' + esc(t("footer.privacy")) + '</a></li>' +
+              '<li><a class="footer-link" href="' + esc(termsHref) + '">' + esc(t("footer.terms")) + '</a></li>' +
               '<li><a class="footer-link" href="mailto:' + esc(studio.email) + '">' + esc(t("footer.email")) + '</a></li>' +
             '</ul>' +
           '</div>' +

@@ -32,6 +32,7 @@
       "footer.itch": "itch.io",
       "footer.github": "GitHub",
       "footer.privacy": "Privacy Policy",
+      "footer.terms": "Terms of Service",
       "footer.email": "Email Support",
       "footer.copyright": "© 2026 Meho Creations. All rights reserved.",
       "footer.madeWith": "Built with care for players & makers.",
@@ -135,6 +136,14 @@
       "privacy.effectiveBadge": "Effective: December 21, 2026",
       "privacy.packageBadge": "Package: com.mehocreations.dinodash & .demo",
 
+      // Terms Page
+      "terms.breadcrumbHome": "Meho Creations",
+      "terms.breadcrumbCurrent": "Terms of Service",
+      "terms.eyebrow": "Google Play Compliance",
+      "terms.title": "Terms of Service",
+      "terms.effectiveBadge": "Effective: December 24, 2026",
+      "terms.packageBadge": "Package: com.mehocreations.dinodash & .demo",
+
       // 404 Page
       "notfound.title": "Page Not Found",
       "notfound.message": "Oops! That level doesn't exist. It may have moved, or a raptor ran off with the link.",
@@ -164,6 +173,7 @@
       "footer.itch": "itch.io",
       "footer.github": "GitHub",
       "footer.privacy": "سياسة الخصوصية",
+      "footer.terms": "شروط الاستخدام",
       "footer.email": "راسل الدعم",
       "footer.copyright": "© 2026 Meho Creations. جميع الحقوق محفوظة.",
       "footer.madeWith": "صُنعت بشغف للاعبين والمطورين.",
@@ -266,6 +276,14 @@
       "privacy.title": "سياسة الخصوصية",
       "privacy.effectiveBadge": "تاريخ السريان: 21 ديسمبر 2026",
       "privacy.packageBadge": "المعرّف: com.mehocreations.dinodash و .demo",
+
+      // Terms Page
+      "terms.breadcrumbHome": "Meho Creations",
+      "terms.breadcrumbCurrent": "شروط الاستخدام",
+      "terms.eyebrow": "التوافق مع Google Play",
+      "terms.title": "شروط الاستخدام",
+      "terms.effectiveBadge": "تاريخ السريان: 24 ديسمبر 2026",
+      "terms.packageBadge": "المعرّف: com.mehocreations.dinodash و .demo",
 
       // 404 Page
       "notfound.title": "الصفحة غير موجودة",
